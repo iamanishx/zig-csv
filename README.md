@@ -1,0 +1,2 @@
+- A light weight csv parser in zig
+- built this while learning zig 
